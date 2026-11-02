@@ -1,13 +1,13 @@
 name = "TierTagger (View other tiers!)"
-filename = "tiertagger-fabric-2.7.0+mc26.3.jar"
+filename = "tiertagger-fabric-2.7.1+mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/dpkYdLu5/versions/JehmZMWh/tiertagger-fabric-2.7.0%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/dpkYdLu5/versions/8KK5od3B/tiertagger-fabric-2.7.1%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "68ec69cc3455d8165d3da12e8a90b1e4148d5849f94423d472c89c088d948442adb9aabd3e8b8d5c02da21380955cd3a7bed94d23afd37d657a49adbcc701def"
+hash = "3f5b5aaf3e2920ffbef7735363fb54d5067a9ba1060591fbc892ed4d5e4f3af8ff39ab5465fd4c61963a36ad9f716d4ca568777a266034aa6a50a9d652f6ee01"
 
 [update]
 [update.modrinth]
 mod-id = "dpkYdLu5"
-version = "JehmZMWh"
+version = "8KK5od3B"
